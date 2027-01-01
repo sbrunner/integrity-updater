@@ -1,5 +1,5 @@
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 110
 
 [tool.ruff.lint]
@@ -20,18 +20,18 @@ convention = "numpy"
 version = "0.0.0"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 BeautifulSoup4 = "4.15.0"
 requests = "2.34.2"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
+prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
 types-requests = "2.33.0.20261030"
 types-beautifulsoup4 = "4.12.0.20250516"
-ruff = "0.17.6"
-pylint = "4.1.4"
+ruff = "0.17.8"
+pylint = "4.2.1"
 
 [tool.poetry-dynamic-versioning]
 enable = true
@@ -63,14 +63,13 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
     'Typing :: Typed',
 ]
 authors = [{name = "Stéphane Brunner",email = "stephane.brunner@gmail.com"}]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["BeautifulSoup4", "requests"]
 
 [project.urls]

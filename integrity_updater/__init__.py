@@ -8,13 +8,13 @@ import os.path
 import re
 import subprocess  # nosec
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup, NavigableString, Tag
 
-CURRENT_YEAR = str(datetime.now(timezone.utc).year)
+CURRENT_YEAR = str(datetime.now(UTC).year)
 
 
 _DEFAULT_ALGORITHM = "sha384"
