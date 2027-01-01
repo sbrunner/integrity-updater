@@ -1,4 +1,4 @@
 c2cciutils==1.8.1
 pre-commit==4.7.0
-poetry==2.5.2
+poetry==2.5.3
 importlib-metadata<10.2.1
